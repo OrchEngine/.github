@@ -50,3 +50,12 @@ body:
       render: shell
     validations:
       required: false
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: What proves this bug is fixed?
+      placeholder: |
+        - [ ] ...
+    validations:
+      required: true

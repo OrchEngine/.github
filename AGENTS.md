@@ -11,6 +11,9 @@ Applies to every repository in the OrchEngine organization.
   - `gh issue edit <number> --type Task`
 - Never use `feature`, `bug`, or `chore` labels for new issues; kind lives in the issue type.
 - Labels describe area, priority, and phase only.
+- Every issue body has a non-empty `Acceptance criteria` section.
+- A sub-ticket body links its exact parent, by canonical issue URL or
+  `owner/repo#number`; use plain `#number` only for the same repository.
 - When touching an untyped issue, set its type.
 
 The issue forms in this repository apply org-wide by default and set the type
